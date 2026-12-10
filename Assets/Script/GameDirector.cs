@@ -1,16 +1,15 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using TMPro;   // 使用 TextMeshPro 文字要加這一行
+using TMPro;
 
-// 導演：管理金錢與倒數時間、更新 UI、時間到停止遊戲
 public class GameDirector : MonoBehaviour
 {
-    public TextMeshProUGUI moneyText;   // 顯示 Money 的文字（outlet）
-    public TextMeshProUGUI timerText;   // 顯示 Timer 的文字（outlet）
-    public GameObject generator;        // 產生器物件，時間到要停掉
+    public TextMeshProUGUI moneyText;
+    public TextMeshProUGUI timerText;   
+    public GameObject generator;        
 
-    public float timeLimit = 60.0f;     // 倒數秒數
+    public float timeLimit = 60.0f;
 
     int money = 0;
     float time;
@@ -38,7 +37,6 @@ public class GameDirector : MonoBehaviour
         UpdateUI();
     }
 
-    // 角色接到硬幣時，由 CoinController 呼叫
     public void AddMoney(int value)
     {
         if (isGameOver) return;
@@ -55,7 +53,7 @@ public class GameDirector : MonoBehaviour
     void GameOver()
     {
         isGameOver = true;
-        if (generator != null) generator.SetActive(false);  // 停止產生硬幣
+        if (generator != null) generator.SetActive(false);//停止產生硬幣
         timerText.text = "Time Up!";
         Time.timeScale = 0;   // 所有用 Time.deltaTime 的移動都會停下來
         Debug.Log("Game Over! Money = " + this.money);
