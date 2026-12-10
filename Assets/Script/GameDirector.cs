@@ -1,3 +1,5 @@
+//UI跟director
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
