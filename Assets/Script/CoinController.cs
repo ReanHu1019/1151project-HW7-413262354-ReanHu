@@ -2,7 +2,6 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-// 掉落物控制：往下掉、掉出畫面自動 Destroy、被角色接住通知導演加分
 public class CoinController : MonoBehaviour
 {
     public int value = 10;          // 金幣 1000 / 銀幣 100 / 銅幣 10（在 Prefab 的 Inspector 設定）
@@ -17,7 +16,6 @@ public class CoinController : MonoBehaviour
 
     void Start()
     {
-        // 和簡報 8-6、8-9 一樣，用名字找到角色和導演
         this.player = GameObject.Find("Player");
         this.director = GameObject.Find("GameDirector");
     }
