@@ -7,3 +7,4 @@
 |-----|-----|-----|
 | 1000元 | 100元 | 10元 |
 
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/866fd4f0-0be6-4424-8fbb-d8a08aa60bc0" />
